@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Secrets and local config
+*.p8
+*.pem
+*.pub
+.env
+profiles.yml
